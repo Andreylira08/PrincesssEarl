@@ -1,2 +1,3 @@
 # PrincesssEarl
-First try
+Building a game engine from scratch
+
