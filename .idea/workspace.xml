@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="BackendCodeEditorMiscSettings">
-    <option name="/Default/Environment/Hierarchy/GeneratedFilesCacheKey/Timestamp/@EntryValue" value="5" type="long" />
+    <option name="/Default/Environment/Hierarchy/GeneratedFilesCacheKey/Timestamp/@EntryValue" value="6" type="long" />
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
   </component>
   <component name="CMakePresetLoader">{
@@ -17,7 +17,12 @@
     <option name="reloaded" value="true" />
   </component>
   <component name="CMakeRunConfigurationManager">
-    <generated />
+    <generated>
+      <config projectName="PrincessEarl" targetName="SDL3_test" />
+      <config projectName="PrincessEarl" targetName="PrincessEarl" />
+      <config projectName="PrincessEarl" targetName="SDL3-shared" />
+      <config projectName="PrincessEarl" targetName="SDL_uclibc" />
+    </generated>
   </component>
   <component name="CMakeSettings">
     <configurations>
@@ -25,7 +30,10 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7149ab7e-57f0-494e-9229-4204b4127c00" name="Changes" comment="" />
+    <list default="true" id="7149ab7e-57f0-494e-9229-4204b4127c00" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,70 +43,86 @@
     <option name="formatViaClangd" value="false" />
   </component>
   <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CMakeLists.txt" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/01-hello-sdl3.cpp" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="MXLEbISr" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000193783022159" />
-      <entry key="MS500" value="1.799216203363916" />
-      <entry key="S2" value="8.970814070283003" />
-      <entry key="S5" value="20.83559321000381" />
-      <entry key="S10" value="32.67629079913442" />
-      <entry key="S30" value="48.00009972851256" />
-      <entry key="S60" value="53.51967198384592" />
-      <entry key="M2" value="56.628191741100345" />
-      <entry key="M5" value="58.61806482634457" />
-      <entry key="M10" value="59.30335606785647" />
-      <entry key="M15" value="59.53429862259652" />
-      <entry key="M30" value="59.766510574053385" />
-      <entry key="H1" value="59.88309618241826" />
-      <entry key="H2" value="59.957157321168516" />
-      <entry key="H4" value="61.85380021910648" />
-      <entry key="D1" value="162.11444438756797" />
-      <entry key="W1" value="262.5178151101565" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="5.216602307402669E-68" />
+      <entry key="S2" value="1.5112869513343808E-17" />
+      <entry key="S5" value="1.8701799825748198E-7" />
+      <entry key="S10" value="4.4352083716642384E-4" />
+      <entry key="S30" value="0.1126931999152178" />
+      <entry key="S60" value="0.6080602285625306" />
+      <entry key="M2" value="1.69665316349147" />
+      <entry key="M5" value="3.5001029934332197" />
+      <entry key="M10" value="4.555848294770701" />
+      <entry key="M15" value="4.987247368694541" />
+      <entry key="M30" value="5.46665063939292" />
+      <entry key="H1" value="5.7288486129101" />
+      <entry key="H2" value="6.788020609174591" />
+      <entry key="H4" value="23.304870392726478" />
+      <entry key="D1" value="266.39132752382716" />
+      <entry key="W1" value="495.20136083639477" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000610507" />
+      <entry key="S10" value="1.0000078134980044" />
+      <entry key="S30" value="1.0198433580379485" />
+      <entry key="S60" value="1.1408664546226261" />
+      <entry key="M2" value="1.3753218014219615" />
+      <entry key="M5" value="1.6757118213895978" />
+      <entry key="M10" value="1.8220169228121756" />
+      <entry key="M15" value="1.877513565487361" />
+      <entry key="M30" value="1.9367569404532643" />
+      <entry key="H1" value="1.967862046189055" />
+      <entry key="H2" value="1.9837997998521115" />
+      <entry key="H4" value="1.9918668256636631" />
+      <entry key="D1" value="1.998639854332347" />
+      <entry key="W1" value="1.9998055801155126" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.3210443266526694" />
-      <entry key="MS500" value="1.588177801984833" />
-      <entry key="S2" value="8.845591022657205" />
-      <entry key="S5" value="20.725417195434066" />
-      <entry key="S10" value="32.59804600957933" />
-      <entry key="S30" value="47.96603466181418" />
-      <entry key="S60" value="53.50136744839459" />
-      <entry key="M2" value="56.618695234452474" />
-      <entry key="M5" value="58.61417994301014" />
-      <entry key="M10" value="59.301398926953205" />
-      <entry key="M15" value="59.53299057134318" />
-      <entry key="M30" value="59.76585489701189" />
-      <entry key="H1" value="59.88276792987829" />
-      <entry key="H2" value="59.956992953282594" />
-      <entry key="H4" value="61.85370975767423" />
-      <entry key="D1" value="162.11435543477313" />
-      <entry key="W1" value="262.51779183212005" />
+      <entry key="MS100" value="5.80667536622422E-4" />
+      <entry key="MS500" value="0.22531261565270758" />
+      <entry key="S2" value="0.6889637584628524" />
+      <entry key="S5" value="0.861546342410673" />
+      <entry key="S10" value="0.9286394909322337" />
+      <entry key="S30" value="1.1059291694149844" />
+      <entry key="S60" value="1.729197549890076" />
+      <entry key="M2" value="3.0553101543687404" />
+      <entry key="M5" value="5.16524319308022" />
+      <entry key="M10" value="6.37155060956035" />
+      <entry key="M15" value="6.860282632699424" />
+      <entry key="M30" value="7.401022592536016" />
+      <entry key="H1" value="7.695479353359245" />
+      <entry key="H2" value="8.771191511649818" />
+      <entry key="H4" value="25.296391186210684" />
+      <entry key="D1" value="268.3898106964454" />
+      <entry key="W1" value="497.20112647124995" />
     </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="2.4.1" />
+    <option name="productBranch" value="Classic" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8,
@@ -113,9 +137,12 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "C/C++ File.01-hello-sdl3.cpp.executor": "Run",
+    "CMake Application.PrincessEarl.executor": "Run",
     "CMake Application.PrincesssEarl.executor": "Run",
     "CidrDebugProfileConversion": "true",
     "Git.Working.Tree.Tab.closed.by.user": "closed",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.RadMigrateCodeStyle": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.cidr.known.project.marker": "true",
@@ -125,35 +152,116 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "develop",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "consents"
+    "settings.editor.selected.configurable": "preferences.keymap"
   }
 }]]></component>
-  <component name="RunManager">
-    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager" selected="CMake Application.PrincessEarl">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="CMakeBoostTestRunConfigurationType" factoryName="Boost Test" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="CMakeCatchTestRunConfigurationType" factoryName="Catch Test" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="CMakeDoctestTestRunConfigurationType" factoryName="doctest Test" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="CMakeGoogleTestRunConfigurationType" factoryName="Google Test" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2" />
+    </configuration>
+    <configuration name="PrincessEarl" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" WORKING_DIR="file://$ProjectFileDir$" PASS_PARENT_ENVS_2="true" PROJECT_NAME="PrincessEarl" TARGET_NAME="PrincessEarl" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="PrincessEarl" RUN_TARGET_NAME="PrincessEarl">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
+    <configuration name="SDL3-shared" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="PrincessEarl" TARGET_NAME="SDL3-shared" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SDL3_test" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="PrincessEarl" TARGET_NAME="SDL3_test" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SDL_uclibc" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="PrincessEarl" TARGET_NAME="SDL_uclibc" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="CMake Application.PrincessEarl" />
+      <item itemvalue="CMake Application.SDL3-shared" />
+      <item itemvalue="CMake Application.SDL3_test" />
+      <item itemvalue="CMake Application.SDL_uclibc" />
+    </list>
   </component>
-  <component name="SelectedDebugProfileService">{
-  &quot;profileIdByStamp&quot;: [
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.PrincesssEarl&quot;,
-        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ File.01-hello-sdl3.cpp"
       },
-      &quot;second&quot;: &quot;ee233d6e-5535-4a3e-b78f-cc8e4388f125&quot;
+      "second": "ee233d6e-5535-4a3e-b78f-cc8e4388f125"
     }
   ],
-  &quot;modificationCount&quot;: 2
-}</component>
+  "modificationCount": 12
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="7149ab7e-57f0-494e-9229-4204b4127c00" name="Changes" comment="" />
